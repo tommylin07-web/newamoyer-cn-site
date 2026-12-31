@@ -43,6 +43,20 @@
 
   .art{margin:44px 0 8px;width:100%;max-width:560px}
 
+  .issue{width:100%;max-width:560px;margin:8px 0 8px;text-align:left}
+  .issue-title{font-family:var(--cn);font-size:clamp(18px,3vw,22px);font-weight:400;
+               line-height:1.7;color:#3c3833;letter-spacing:.04em;text-align:center;margin-bottom:22px}
+  html[lang="en"] .issue-title{font-family:var(--serif);letter-spacing:.01em;line-height:1.45;
+                              font-size:clamp(20px,3.2vw,26px)}
+  .issue-cover{display:block;width:100%;height:auto;margin:0 auto 28px}
+  .issue h2{font-family:var(--ui);font-size:11px;letter-spacing:.28em;color:var(--soft);
+            font-weight:500;margin:22px 0 8px}
+  html[lang="en"] .issue h2{font-family:var(--serif);letter-spacing:.16em;font-size:13px}
+  .issue p{font-family:var(--cn);font-size:15px;line-height:1.95;color:#4a463f;letter-spacing:.03em}
+  html[lang="en"] .issue p{font-family:var(--serif);font-size:17px;line-height:1.65;letter-spacing:.01em}
+  .issue .issue-type{margin-top:14px;color:var(--soft);font-size:13px}
+  html[lang="en"] .issue .issue-type{font-size:15px}
+
   .cta{margin-top:36px;display:flex;flex-direction:column;align-items:center}
   .qr{width:196px;height:196px;image-rendering:pixelated;background:#fff;
       border:1px solid var(--line);padding:8px}
@@ -89,6 +103,7 @@
     .qr{width:180px;height:180px}
     .notes{margin-top:40px}
     html[lang="en"] .statement{font-size:17px;line-height:1.65}
+    .issue{margin-top:4px}
   }
 </style>
 </head>
@@ -103,6 +118,18 @@
     </h1>
 
     <div class="rule" aria-hidden="true"><span class="l"></span><span class="d"></span><span class="l"></span></div>
+
+    <article class="issue" id="issue-no01">
+      <h2 class="issue-title" id="t-issue-title">鹭誌 No.01｜《茶桌仔》· 陈花现，NO.01，2027年1月1日</h2>
+      <img class="issue-cover" src="images/covers/no01-chenhuaxian.jpg" width="1200" height="1600" alt="鹭誌创刊号封面：陈花现《茶桌仔》" id="t-issue-cover">
+      <h2 id="t-art-label">作品简介</h2>
+      <p id="t-art">一道深灰拱门框住窗外的海。白发老人侧身坐在茶桌仔前，手里端着碗，桌上摆着红色茶壶、几只小茶杯和一只红色暖水瓶。左上角垂下一枝红花，右边探进一片芭蕉叶。远处山丘顶上立着一座圆顶小塔，天上飞过三只鸟。粗灰线勾轮廓，平涂淡彩，画的是闽南临海「茶桌仔」的一个午后。</p>
+      <h2 id="t-bio-label">作者小传</h2>
+      <p id="t-bio">陈花现，本名陈文滨，厦门插画师、闽南传统彩绘作者，厦门市闽南传统彩绘技艺区级传承人。2012 年起从事闽南传统彩绘创作，作品以线描见长。</p>
+      <h2 id="t-more-label">其他</h2>
+      <p id="t-more">《鹭誌 The New Amoyer》今天创刊。鹭誌不是一本真的杂志，而是一个致敬《纽约客》的艺术家共创项目，用插画师的眼睛重新发现这座城市。创刊号用陈花现的《茶桌仔》开场，这一周每天会发一张厦门城市插画封面。</p>
+      <p class="issue-type" id="t-type">刊头字体获上海摩登体授权使用。</p>
+    </article>
 
     <p class="statement" id="t-statement">一本只存在于插画里的厦门杂志。<br>2027 年 1 月 1 日创刊，<br>创刊那一周每天一张封面。</p>
 
@@ -166,6 +193,15 @@
       html:'zh-CN',
       btn:'EN',
       btnLabel:'Switch to English',
+      issueTitle:'鹭誌 No.01｜《茶桌仔》· 陈花现，NO.01，2027年1月1日',
+      issueAlt:'鹭誌创刊号封面：陈花现《茶桌仔》',
+      artLabel:'作品简介',
+      art:'一道深灰拱门框住窗外的海。白发老人侧身坐在茶桌仔前，手里端着碗，桌上摆着红色茶壶、几只小茶杯和一只红色暖水瓶。左上角垂下一枝红花，右边探进一片芭蕉叶。远处山丘顶上立着一座圆顶小塔，天上飞过三只鸟。粗灰线勾轮廓，平涂淡彩，画的是闽南临海「茶桌仔」的一个午后。',
+      bioLabel:'作者小传',
+      bio:'陈花现，本名陈文滨，厦门插画师、闽南传统彩绘作者，厦门市闽南传统彩绘技艺区级传承人。2012 年起从事闽南传统彩绘创作，作品以线描见长。',
+      moreLabel:'其他',
+      more:'《鹭誌 The New Amoyer》今天创刊。鹭誌不是一本真的杂志，而是一个致敬《纽约客》的艺术家共创项目，用插画师的眼睛重新发现这座城市。创刊号用陈花现的《茶桌仔》开场，这一周每天会发一张厦门城市插画封面。',
+      type:'刊头字体获上海摩登体授权使用。',
       statement:'一本只存在于插画里的厦门杂志。<br>2027 年 1 月 1 日创刊，<br>创刊那一周每天一张封面。',
       qrAlt:'',
       cta:'添加鹭誌微信：thenewamoyer<br>（TheNewAmoyer | 鹭誌）<br>投稿和沟通都在这里。<br>加好友时请备注「投稿＋名字」。',
@@ -185,6 +221,15 @@
       html:'en',
       btn:'中',
       btnLabel:'切换到中文',
+      issueTitle:'The New Amoyer No.01 — Tea Table (茶桌仔) by Chen Huaxian, January 1, 2027',
+      issueAlt:'Launch issue cover: Chen Huaxian, Tea Table (茶桌仔)',
+      artLabel:'Artwork',
+      art:'An arch in dark grey frames the sea beyond the window. A white-haired old man sits sideways at a tea table, holding a bowl; on the table are a red teapot, a few small teacups and a red thermos. A branch of red flowers hangs from the upper left, and a banana leaf reaches in from the right. On a distant hilltop stands a small domed tower, and three birds fly across the sky. Bold grey outlines and flat, light washes of colour capture an afternoon at a seaside "tea table" in southern Fujian.',
+      bioLabel:'About the artist',
+      bio:'Chen Huaxian (born Chen Wenbin) is a Xiamen illustrator and painter of traditional Minnan decorative painting, and a district-level inheritor of Xiamen\'s Minnan traditional decorative painting craft. He has worked in Minnan decorative painting since 2012 and is known for his line drawing.',
+      moreLabel:'',
+      more:'The New Amoyer launches today. It is not a real magazine, but an artist co-creation project paying tribute to The New Yorker, rediscovering this city through illustrators’ eyes.',
+      type:'Masthead typeface licensed from Shanghai Modeng.',
       statement:'An illustrated magazine for Amoy (Xiamen).<br>Launching 1 January 2027,<br>with one cover a day through launch week.',
       qrAlt:'',
       cta:'Please send submissions, confirmation forms, and questions by email to <a href="mailto:hello@newamoyer.com">hello@newamoyer.com</a>.',
@@ -207,6 +252,16 @@
     document.documentElement.lang=t.html;
     document.getElementById('langbtn').textContent=t.btn;
     document.getElementById('langbtn').setAttribute('aria-label',t.btnLabel);
+    document.getElementById('t-issue-title').textContent=t.issueTitle;
+    document.getElementById('t-issue-cover').alt=t.issueAlt;
+    document.getElementById('t-art-label').textContent=t.artLabel;
+    document.getElementById('t-art').textContent=t.art;
+    document.getElementById('t-bio-label').textContent=t.bioLabel;
+    document.getElementById('t-bio').textContent=t.bio;
+    document.getElementById('t-more-label').textContent=t.moreLabel;
+    document.getElementById('t-more-label').hidden=!t.moreLabel;
+    document.getElementById('t-more').textContent=t.more;
+    document.getElementById('t-type').textContent=t.type;
     document.getElementById('t-statement').innerHTML=t.statement;
     document.getElementById('t-qr-alt').alt=t.qrAlt;
     document.getElementById('t-cta').innerHTML=t.cta;
